@@ -17,6 +17,12 @@ Fitur yang belum direncanakan untuk dikembangkan pada rilis pertama adalah:
 1. Layanan pengantaran makanan langsung ke lokasi mahasiswa.
 2. Integrasi otomatis dengan payment gateway atau layanan perbankan.
 
+### Alasan Pengecualian
+
+Integrasi otomatis dengan payment gateway belum dimasukkan dalam rilis pertama karena membutuhkan kerja sama dengan penyedia layanan pembayaran, konfigurasi keamanan, serta pengujian transaksi yang lebih kompleks.
+
+Pengembangan awal akan berfokus pada pencatatan metode pembayaran oleh kasir tanpa integrasi pembayaran otomatis. Hal ini dilakukan agar pengembangan KantinKita dapat lebih memprioritaskan kebutuhan utama kantin, seperti transaksi, preorder, pengelolaan stok, dan laporan penjualan.
+
 ## 3. Batasan Proyek
 
 Pengembangan awal KantinKita berfokus pada proses operasional kantin, khususnya pencatatan transaksi, preorder mahasiswa, pengelolaan stok, dan laporan penjualan.
